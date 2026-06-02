@@ -1,6 +1,7 @@
 {
     "userspace_version": "1.1",
     "build_targets": [
-        ["ferris/sweep", "jasmine"]
+        ["ferris/sweep", "jasmine"],
+        ["keychron/q4/ansi/v1", "jasmine"]
     ]
 }
