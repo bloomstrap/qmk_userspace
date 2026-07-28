@@ -34,14 +34,16 @@ enum layers {
 /* Home Row Mods:
  * https://precondition.github.io/home-row-mods */
 
-#define HRM_R LALT_T(KC_R)
-#define HRM_S LSFT_T(KC_S)
-#define HRM_T LGUI_T(KC_T)
-#define HRM_D LCTL_T(KC_D)
-#define HRM_N RGUI_T(KC_N)
-#define HRM_E RSFT_T(KC_E)
-#define HRM_I RALT_T(KC_I)
-#define HRM_H RCTL_T(KC_H)
+#define HRM_R   LALT_T(KC_R)
+#define HRM_S   LSFT_T(KC_S)
+#define HRM_T   LGUI_T(KC_T)
+#define HRM_D   LCTL_T(KC_D)
+#define HRM_N   RGUI_T(KC_N)
+#define HRM_E   RSFT_T(KC_E)
+#define HRM_I   RALT_T(KC_I)
+#define HRM_H   RCTL_T(KC_H)
+#define SYM_J   LT(SYM, KC_J)
+#define SYM_COM LT(SYM, KC_COMM)
 
 /* One Shot Keys:
  * https://github.com/qmk/qmk_firmware/blob/master/docs/one_shot_keys.md */
@@ -66,9 +68,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   //|--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------|
          KC_C,   HRM_R,   HRM_S,   HRM_T,    KC_G,                         KC_M,   HRM_N,   HRM_E,   HRM_I,    KC_A,
   //|--------+--------+--------+--------+--------|                    |--------+--------+--------+--------+--------|
-         KC_Q,    KC_J,    KC_V,   HRM_D,    KC_K,                         KC_X,   HRM_H, KC_SLSH, KC_COMM,  KC_DOT,
+         KC_Q,   SYM_J,    KC_V,   HRM_D,    KC_K,                         KC_X,   HRM_H, KC_SLSH, SYM_COM,  KC_DOT,
   //|--------+--------+--------+--------+--------+--------|  |--------+--------+--------+--------+--------+--------|
-                                          TAB_NAV, SPC_SYM,    ENT_SYM, REP_NUM
+                                          TAB_NAV,  KC_SPC,     KC_ENT, REP_NUM
                                       //`-----------------'  `-----------------'
   ),
 

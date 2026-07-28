@@ -4,8 +4,8 @@ COMB(tilde,           KC_TILD,        KC_L,          KC_Y)
 COMB(delword,         C(KC_BSPC),     HRM_S,         HRM_T)
 COMB(capsword,        CW_TOGG,        HRM_S,         HRM_E)
 COMB(escape,          KC_ESC,         HRM_N,         HRM_E)
-COMB(vim_cmd,         KC_COLN,        KC_J,          KC_V)
-COMB(esc_seq,         KC_BSLS,        KC_SLSH,       KC_COMM)
+COMB(vim_cmd,         KC_COLN,        SYM_J,         KC_V)
+COMB(esc_seq,         KC_BSLS,        KC_SLSH,       SYM_COM)
 
 /* vim: set filetype=c: */
 
