@@ -1,11 +1,36 @@
 // name               result          1st chord key  2nd chord key  3rd chord key
 
+// vertical numbers
+COMB(num_1,           KC_1,           KC_W,          KC_C)
+COMB(num_2,           KC_2,           KC_L,          HRM_R)
+COMB(num_3,           KC_3,           KC_Y,          HRM_S)
+COMB(num_4,           KC_4,           KC_P,          HRM_T)
+COMB(num_5,           KC_5,           KC_B,          KC_G)
+COMB(num_6,           KC_6,           KC_Z,          KC_M)
+COMB(num_7,           KC_7,           KC_F,          HRM_N)
+COMB(num_8,           KC_8,           KC_O,          HRM_E)
+COMB(num_9,           KC_9,           KC_U,          HRM_I)
+COMB(num_0,           KC_0,           KC_QUOT,       KC_A)
+
+// top row left
 COMB(tilde,           KC_TILD,        KC_L,          KC_Y)
+
+// home row left
+COMB(tab,             KC_TAB,         HRM_R,         HRM_S)
 COMB(delword,         C(KC_BSPC),     HRM_S,         HRM_T)
+
+// home row middle
 COMB(capsword,        CW_TOGG,        HRM_S,         HRM_E)
+
+// home row right
 COMB(escape,          KC_ESC,         HRM_N,         HRM_E)
-COMB(vim_cmd,         KC_COLN,        SYM_J,         KC_V)
-COMB(esc_seq,         KC_BSLS,        KC_SLSH,       SYM_COM)
+
+// bottom row left
+COMB(xmonad,          G(KC_A),        SYM_J,         KC_V)
+COMB(wezterm,         A(KC_A),        KC_V,          HRM_D)
+
+// bottom row right
+COMB(vim_cmd,         KC_COLN,        KC_SLSH,       SYM_COM)
+COMB(esc_seq,         KC_BSLS,        HRM_H,         KC_SLSH)
 
 /* vim: set filetype=c: */
-
