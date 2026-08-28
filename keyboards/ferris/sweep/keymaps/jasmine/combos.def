@@ -26,8 +26,8 @@ COMB(capsword,        CW_TOGG,        HRM_S,         HRM_E)
 COMB(escape,          KC_ESC,         HRM_N,         HRM_E)
 
 // bottom row left
-COMB(xmonad,          G(KC_A),        SYM_J,         KC_V)
-COMB(wezterm,         A(KC_A),        KC_V,          HRM_D)
+COMB(xmonad,         G(KC_A),        KC_V,          HRM_D)
+COMB(wezterm,          A(KC_A),        SYM_J,         KC_V)
 
 // bottom row right
 COMB(vim_cmd,         KC_COLN,        KC_SLSH,       SYM_COM)
