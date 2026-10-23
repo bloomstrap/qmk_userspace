@@ -26,11 +26,11 @@ COMB(capsword,        CW_TOGG,        HRM_S,         HRM_E)
 COMB(escape,          KC_ESC,         HRM_N,         HRM_E)
 
 // bottom row left
-COMB(xmonad,         G(KC_A),        KC_V,          HRM_D)
-COMB(wezterm,          A(KC_A),        SYM_J,         KC_V)
+COMB(xmonad,          G(KC_A),        KC_V,          HRM_D)
+COMB(vim_cmd,         KC_COLN,        SYM_J,         KC_V)
 
 // bottom row right
-COMB(vim_cmd,         KC_COLN,        KC_SLSH,       SYM_COM)
-COMB(esc_seq,         KC_BSLS,        HRM_H,         KC_SLSH)
+COMB(esc_seq,         KC_BSLS,        KC_SLSH,       SYM_COM)
+COMB(wezterm,         A(KC_A),        HRM_H,         KC_SLSH)
 
 /* vim: set filetype=c: */
