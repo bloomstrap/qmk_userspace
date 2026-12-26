@@ -1,25 +1,14 @@
 # QMK Keymaps
 
-<div align="center">
-<img src="./assets/img/keyboards/ferris-sweep.jpg" width="70%" alt="ferris-sweep">
-</div>
+My keymap for the Ferris Sweep. It uses my own layout, **Beryl**, which is based on
+[Zak](https://codeberg.org/zakkkk)'s Sunstone.
 
-## Table of Contents
-- [Installation](#installation)
-- [About](#about)
-- [Features](#features)
-- [My Keymap](#my-keymap)
-- [References](#references)
+## Setup
+Needs [QMK](https://docs.qmk.fm/newbs_getting_started).
 
-## Installation
-
-### Prerequisites
-Follow the [getting started](https://docs.qmk.fm/#/newbs_getting_started) docs to install [QMK Firmware](https://docs.qmk.fm/#/)
-
-### Setup
 ```sh
 # Clone the userspace
-git clone https://github.com/althyria/qmk_userspace.git
+git clone --recurse-submodules https://github.com/bloomstrap/qmk_userspace.git
 
 # Configure QMK to use external userspace
 qmk config user.overlay_dir="$(realpath qmk_userspace)"
@@ -31,46 +20,44 @@ qmk compile -kb ferris/sweep -km jasmine
 qmk flash -kb ferris/sweep -km jasmine
 ```
 
-## About
+## Beryl
 
-This is a custom QMK userspace for the Ferris Sweep keyboard, featuring the **[Canary layout](https://github.com/Apsu/Canary)** - a collaborative design by the Alternate Keyboard Layout (AKL) community with over 55% rolling trigrams for a flowy typing feel. The keymap includes extensive customizations for improved typing efficiency, emphasizing minimal finger movement through home row mods, combos, and application prefix keys on the thumbs.
+```
+BASE                     SYM
+k l d b v  j . u o y     ; ) ( , %  < > $ ' =
+h r t @ g  m n i a s     : - / @ +  \ { } " .
+' q p c w  , f ? x z     ! # ` * ~  _ [ ] | &
+      space  e                hold  space
 
-### Design Philosophy
-- **Comfort first**: All frequently used keys accessible without leaving home position
-- **Reduced friction**: Common mistakes and shortcuts handled transparently
-- **Minimal layers**: 5 carefully designed layers with logical access patterns
+MAGIC (@ repeats, except)
+ip m. nf rl              a-z 0-9    " = "
+ui ys 'v                 space ! =  "= "
+                         & |        again + space
+                         "          ", "
+                         )          " {"
+b c g v w                ] }        ;
+nothing                  ( [ {      close, @ steps in
+, . ? nothing            , % + * ~  nothing
 
-## Features
+ADAPTIVE (after: these swap)
+a: e y                   *: , {
+h: a r                   !: ( {
+n: h .    n: r ,         (: ! }
+u: f t                   ': " ~
+                         ": ' &
 
-### Autocorrect
-Automatically fixes common typing mistakes in real-time. Maintains a dictionary of frequently mistyped words and corrects them as you type, reducing the need for manual backspacing and retyping.
+COMBOS (off on SYM)
+p c  delete word         f ?  escape
+q p  tab                 ? x  enter
+r t  xmonad prefix       i a  wezterm prefix
+' q  @                   x z  ^
+c f  caps word
+```
 
-### Combos
-Press multiple keys simultaneously to output different characters or trigger actions. Enables access to numbers, symbols, and commands without leaving the home position, reducing finger travel and improving typing efficiency.
-
-### Home Row Mods
-Modifier keys (Alt, Shift, GUI, Ctrl) placed on the home row as dual-function keys. Tap for the letter, hold for the modifier. Eliminates the need to reach for traditional modifier positions, reducing hand movement and strain.
-
-### Prefix Keys
-Dual-function thumb keys that serve as both layer activators and application prefix keys:
-- **Xmonad Prefix**:
-    - Tap to send the xmonad window manager prefix, hold for the NAV layer
-- **Wezterm Prefix:**
-    - Tap to send the WezTerm terminal prefix, hold for the NUM layer
-
-## My Keymap
-
-<div align="center">
-<img src="./assets/img/keymaps/ferris.png" width="100%" alt="ferris-keymap">
-</div>
+Swaps end after a second and skip capitals. Rules live in `beryl.c`.
 
 ## References
-
-**[Precondition](https://precondition.github.io/home-row-mods)**<br>
-Home row mods timing and configuration guidance
-
-**[Pascal Getreuer](https://getreuer.info/posts/keyboards/index.html)**<br>
-Advanced QMK features and custom keycodes
-
-**[Jonas Hietala](https://www.jonashietala.se/series/t-34/)**<br>
-Keyboard layout development journey
+- [mana2](https://codeberg.org/zakkkk/mana2): layout analyzer, used to make Beryl
+- [akl.gg](https://akl.gg): alternative keyboard layouts
+- [Precondition](https://precondition.github.io/home-row-mods): home row mods
+- [Pascal Getreuer](https://getreuer.info/posts/keyboards/index.html): QMK features, Sentence Case

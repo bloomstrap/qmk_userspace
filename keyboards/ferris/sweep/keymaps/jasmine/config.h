@@ -30,3 +30,11 @@
 
 // Combo keys are always checked from layer 0.
 #define COMBO_ONLY_FROM_LAYER 0
+
+// Combos are turned off on some layers.
+#define COMBO_SHOULD_TRIGGER
+
+// Combos are chords by default, some can also be rolled (ms).
+#define COMBO_TERM 50
+#define COMBO_ROLL_TERM 150
+#define COMBO_TERM_PER_COMBO

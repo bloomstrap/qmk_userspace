@@ -14,3 +14,9 @@
 compile_commands.json
 .clangd/
 .cache/
+
+# Claude Code
+.claude/
+
+# Personal notes
+/TODO.md

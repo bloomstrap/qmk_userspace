@@ -9,7 +9,9 @@ LTO_ENABLE = yes
 AUTOCORRECT_ENABLE = yes
 CAPS_WORD_ENABLE   = yes
 COMBO_ENABLE       = yes
-REPEAT_KEY_ENABLE  = yes
+
+# Magic and adaptive keys
+SRC += beryl.c
 
 # Combo dictionary
 ifeq ($(COMBO_ENABLE),yes)
